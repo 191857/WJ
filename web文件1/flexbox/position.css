@@ -1,0 +1,99 @@
+/* ======== 基础样式 (无需修改) ======== */
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  margin: 20px;
+}
+
+.container {
+  width: 500px;
+  /* 将高度增加，为 z-index 练习提供空间 */
+  height: 500px; 
+  border: 3px solid #333;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+.box {
+  width: 150px; /* 宽度统一，方便观察 */
+  height: 100px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.box-1 { background-color: #e74c3c; }
+.box-2 { background-color: #3498db; }
+.box-3 { background-color: #2ecc71; }
+.box-4 { background-color: #f1c40f; }
+
+.box-fixed {
+  width: 150px;
+  height: 50px;
+  background-color: #9b59b6;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* ★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★ */
+/* ★                                          ★ */
+/* ★         任务区：请在这里修改代码         ★ */
+/* ★                                          ★ */
+/* ★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★ */
+
+/* 任务 2: 修改 Box 2 (Relative) */
+.box-2 {
+  background-color: #3498db;
+  /* 在这里添加 position 和坐标属性 */
+  
+
+}
+
+/* 任务 3 & 4: 修改 Box 3 和 .container (Absolute) */
+.container {
+  width: 500px;
+  height: 500px;
+  border: 3px solid #333;
+  padding: 10px;
+  margin-top: 30px;
+  /* 任务4会在这里添加代码 */
+  
+}
+.box-3 {
+  background-color: #2ecc71;
+  /* 在这里添加 position 和坐标属性 */
+  
+}
+
+/* 任务 5: 修改 .box-fixed (Fixed) */
+.box-fixed {
+  width: 150px;
+  height: 50px;
+  background-color: #9b59b6;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  /* 在这里添加 position 和坐标属性 */
+  
+
+}
+
+/* 任务 6: 修改 Box 1 (Sticky) */
+.box-1 {
+  background-color: #e74c3c;
+  /* 在这里添加 position 和坐标属性 */
+  
+
+}
+
+/* 挑战任务: z-index */
+/* 这个任务需要你同时修改 Box-2 和 Box-3 的代码 */
